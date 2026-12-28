@@ -7,6 +7,7 @@
 - [AI Engineering Roadmap](ai-engineering-roadmap.md)
 - [Interview 1](interview-1.md)
 - [Google Interview Experience](google-interview-experience.md)
+- [2026 in AI Timeline & 2027 Prediction](2026-in-ai-timeline-and-2027-prediction.md)
 - [RAG Interview Questions](rag-interview-questions.md)
 - [AI research internships, jobs](AI%20research%20internships,%20jobs/)
 - [AI Businesses](AI%20Businesses/)

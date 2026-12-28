@@ -3,8 +3,10 @@
 ## Contents
 - [12 Production AI Engineering Concepts (PDF)](12-production-ai-engineering-concepts.pdf)
 - [12 Agentic AI Engineering Projects](12-agentic-ai-engineering-projects.md)
+- [15 AI Security Projects for 2027](15-ai-security-projects-2027.md)
 - [AI Engineering Roadmap](ai-engineering-roadmap.md)
 - [Interview 1](interview-1.md)
+- [Google Interview Experience](google-interview-experience.md)
 - [RAG Interview Questions](rag-interview-questions.md)
 - [AI research internships, jobs](AI%20research%20internships,%20jobs/)
 - [AI Businesses](AI%20Businesses/)

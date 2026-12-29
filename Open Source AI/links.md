@@ -15,3 +15,12 @@ Your REST APIs and AI tools can now run in the same application, powered by Fast
 A useful step toward building backends that AI agents can interact with.
 https://lnkd.in/dnbBjGjJ
 #FastAPI #MCP #Python #AIEngineering
+
+---
+
+**Phone Mirror (Mac + Android)** — https://www.phonemirror.in
+- Type on your Android phone with your Mac keyboard
+- Drag files both ways, folders included
+- Quick Share between Android and Mac, like AirDrop
+- Notifications, screenshots, and screen recording on the Mac
+- No account, no cloud — your screen and files stay between your two devices

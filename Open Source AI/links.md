@@ -24,3 +24,7 @@ https://lnkd.in/dnbBjGjJ
 - Quick Share between Android and Mac, like AirDrop
 - Notifications, screenshots, and screen recording on the Mac
 - No account, no cloud — your screen and files stay between your two devices
+
+---
+
+- https://gyaanstack.com/_auth/trial.php

@@ -39,3 +39,4 @@ The real productivity advantage isn't just using a powerful AI model — it's co
 ## Related References
 - Zero Data Retention / Data retention practices (Anthropic Privacy Center): https://privacy.claude.com/en/articles/15425996-data-retention-practices-for-covered-models
 - Shared agent governance tool mentioned in discussion: https://gorlx.ai
+- CloudWatch Omni Meets a Loan Underwriting Agent: Traces, Guardrails, and Evals on Bedrock AgentCore and EKS: https://builder.aws.com/content/3NrbhpNrRp651PXNiVIYn9eXcF8/cloudwatch-omni-meets-a-loan-underwriting-agent-traces-guardrails-and-evals-on-bedrock-agentcore-and-eks
